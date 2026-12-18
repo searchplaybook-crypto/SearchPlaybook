@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="https://ik.imagekit.io/wemustcreate/Shield.png?updatedAt=1777882057056" type="image/png">
+  <title>The Flow: an offline app built on an Android phone | Insights</title>
+  <meta name="description" content="How an offline quote and expense app for a Johannesburg catering kitchen was built on a mid-tier Android phone with LLMs and no desktop, with screenshots and full tech specs.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://wemustcreate.online/intel/the-flow-offline-app.html">
+  <link rel="sitemap" type="application/xml" href="../sitemap.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="WeMustCreate">
+  <meta property="og:locale" content="en_ZA">
+  <meta property="og:title" content="The Flow: an offline app built on an Android phone | Insights">
+  <meta property="og:description" content="How an offline quote and expense app for a Johannesburg catering kitchen was built on a mid-tier Android phone with LLMs and no desktop, with screenshots and full tech specs.">
+  <meta property="og:url" content="https://wemustcreate.online/intel/the-flow-offline-app.html">
+  <meta property="og:image" content="https://wemustcreate.online/assets/img/flow-details.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="The Flow: an offline app built on an Android phone | Insights">
+  <meta name="twitter:description" content="How an offline quote and expense app for a Johannesburg catering kitchen was built on a mid-tier Android phone with LLMs and no desktop, with screenshots and full tech specs.">
+  <meta name="twitter:image" content="https://wemustcreate.online/assets/img/flow-details.jpg">
+  <meta name="theme-color" content="#09090B">
+  <link rel="stylesheet" href="/assets/css/fonts.css">
+  <link rel="preload" href="/assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/css/intel-dashboard.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "name": "The Flow: an offline app built on an Android phone | Insights",
+  "headline": "An offline app built on an everyday Android phone",
+  "author": {"@type": "Person", "name": "Llewellyn O'Shea"},
+  "description": "How an offline quote and expense app for a Johannesburg catering kitchen was built on a mid-tier Android phone with LLMs and no desktop, with screenshots and full tech specs.",
+  "url": "https://wemustcreate.online/intel/the-flow-offline-app.html",
+  "inLanguage": "en-ZA",
+  "dateModified": "2026-12-06",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "WeMustCreate",
+    "url": "https://wemustcreate.online/"
+  },
+  "publisher": {
+    "@id": "https://wemustcreate.online/#organization"
+  },
+  "breadcrumb": {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://wemustcreate.online/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Insights and ideas",
+        "item": "https://wemustcreate.online/insights.html"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "The Flow offline app",
+        "item": "https://wemustcreate.online/intel/the-flow-offline-app.html"
+      }
+    ]
+  }
+}
+  </script>
+<!-- site-menu:assets -->
+<link rel="stylesheet" href="../assets/css/site-menu.css">
+<script src="../assets/js/site-menu.js" defer></script>
+<!-- /site-menu:assets -->
+  <link rel="stylesheet" href="/assets/css/footer.css">
+  <style>
+    .win-body .shots { display: grid; gap: var(--s-3); grid-template-columns: 1fr; margin: 0 !important; padding: 0 !important; list-style: none; }
+    .win-body .shots li { padding: 0; margin: 0; }
+    @media (min-width: 720px) { .win-body .shots { grid-template-columns: repeat(3, 1fr); } }
+    .shots figure { margin: 0; display: flex; flex-direction: column; gap: 0.5rem; }
+    .shots img { width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--graphite); }
+    .shots figcaption { color: var(--muted); font-size: var(--text-sm); }
+    .spec-list { padding-left: 1.1rem; display: grid; gap: 0.5rem; }
+    .spec-list li { color: var(--muted); font-size: 0.95rem; }
+    .spec-list strong { color: var(--cream); }
+  </style>
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="../" class="logo" aria-label="WeMustCreate home">
+        <img src="https://ik.imagekit.io/wemustcreate/Shield.png?updatedAt=1777882057056" alt="" width="32" height="32">
+        <span class="logo-text">SEARCH <span>PLAYBOOK</span></span>
+      </a>
+      <!-- site-menu:button -->
+<button type="button" class="sm-btn" popovertarget="site-menu" aria-controls="site-menu" data-site-menu-open><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span class="sm-btn-label">Menu</span></button>
+<!-- /site-menu:button -->
+      <nav class="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="../">Home</a></li>
+          <li><a href="../solutions.html">Solutions</a></li>
+          <li><a href="../collective.html">Collective</a></li>
+          <li><a href="../intel.html" aria-current="page">Intel Hub</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <ol><li><a href="../">Home</a></li><li><a href="../insights.html">Insights and ideas</a></li><li aria-current="page">The Flow offline app</li></ol>
+    </nav>
+    <section class="page-head" aria-labelledby="page-title">
+      <p class="eyebrow">Insights &middot; Build story &middot; Offline app</p>
+      <h1 id="page-title">An offline app built on an everyday Android phone</h1>
+      <p class="lede">The Flow is a quote and expense app that works with no signal. I built it on a mid-tier Android phone, with LLMs and no desktop, for a busy Johannesburg catering kitchen.</p>
+    </section>
+
+    <div class="panel-stack">
+      <article class="win panel" aria-labelledby="start-title">
+        <div class="win-bar" aria-hidden="true"><span class="dot dot-red"></span><span class="dot dot-yellow"></span><span class="dot dot-green"></span><span class="win-id">Where it started</span></div>
+        <div class="win-body">
+          <p class="win-tag">Build story</p>
+          <h2 id="start-title">From the driver&rsquo;s seat to the Flow</h2>
+          <p>I went on site to begin onboarding a new client and was handed a written supplier list with 70+ items and the keys to the van. I had never been to half of those suppliers, and the cutoff was 5:00 PM. I used Google Maps for arrival times and drove the run myself.</p>
+          <p>Driving the run gave me the full scope of the pre-event days and the event day. I could not walk in and demand answers from a kitchen that was already busy, so I started building the Flow on the road. With LLMs and no desktop in sight, I turned that list into an app that fits on a phone.</p>
+          <p>Two limits shaped every choice: kitchens and supplier stops have patchy signal, and the business does not need another subscription.</p>
+        </div>
+      </article>
+
+      <article class="win panel" aria-labelledby="does-title">
+        <div class="win-bar" aria-hidden="true"><span class="dot dot-red"></span><span class="dot dot-yellow"></span><span class="dot dot-green"></span><span class="win-id">What it does</span></div>
+        <div class="win-body">
+          <p class="win-tag">Request to event</p>
+          <h2 id="does-title">From request to event in nine steps</h2>
+          <ol>
+            <li><strong>Details.</strong> Client, location, date, serve time and guests.</li>
+            <li><strong>Menu.</strong> Everything an event needs, from mains to desserts and from tables to candelabras.</li>
+            <li><strong>Pricing.</strong> A base rate per guest plus service costs for kitchen hands, waiters, the strike-down team and pre-event runs.</li>
+            <li><strong>Checklist.</strong> Ingredients grouped by supplier and priced from the previous events log.</li>
+            <li><strong>Send.</strong> The quote only, by WhatsApp to the owner.</li>
+            <li><strong>Status.</strong> Draft, with owner, approved, sent to client. Approval covers the quote only.</li>
+            <li><strong>Run plan.</strong> Planned spend by supplier, copied into the driver&rsquo;s checklist.</li>
+            <li><strong>Slips.</strong> Every supplier purchase is logged against planned spend, so card and cash totals do not drift.</li>
+            <li><strong>Staff sheet.</strong> A printable sheet for the event manager.</li>
+          </ol>
+          <p>Still to come: invoicing.</p>
+        </div>
+      </article>
+
+      <article class="win panel" aria-labelledby="shots-title">
+        <div class="win-bar" aria-hidden="true"><span class="dot dot-red"></span><span class="dot dot-yellow"></span><span class="dot dot-green"></span><span class="win-id">Screens</span></div>
+        <div class="win-body">
+          <p class="win-tag">Screenshots</p>
+          <h2 id="shots-title">The Flow on a phone</h2>
+          <ul class="shots">
+            <li><figure><img src="../assets/img/flow-details.jpg" alt="The Flow, step 1: the details form asking for client, location, date, serve time and guests." width="720" height="1386" loading="lazy"><figcaption>Step 1: Details. Five guided steps take a quote from details to menu, price, an auto-filled checklist and a one-tap send.</figcaption></figure></li>
+            <li><figure><img src="../assets/img/flow-expenses.jpg" alt="The Flow expenses screen showing supplier slips logged against planned spend." width="720" height="1489" loading="lazy"><figcaption>Expenses. Every till slip is logged against planned spend.</figcaption></figure></li>
+            <li><figure><img src="../assets/img/flow-sync.jpg" alt="The Flow sync screen for moving quotes between a phone and a PC." width="720" height="1489" loading="lazy"><figcaption>Sync: phone and PC. One file moves quotes, prices and slips. The newest version of each quote wins.</figcaption></figure></li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="win panel" aria-labelledby="specs-title">
+        <div class="win-bar" aria-hidden="true"><span class="dot dot-red"></span><span class="dot dot-yellow"></span><span class="dot dot-green"></span><span class="win-id">Tech specs</span></div>
+        <div class="win-body">
+          <p class="win-tag">For developers and vibe coders</p>
+          <h2 id="specs-title">Tech specs</h2>
+          <h3 class="guide-sub">File, network and storage</h3>
+          <ul class="spec-list">
+            <li><strong>Format:</strong> one HTML file of about 84 KB. Plain JavaScript and CSS, system fonts, no libraries, no frameworks, no build step and no external files.</li>
+            <li><strong>Network policy:</strong> a Content Security Policy sets default-src to none and blocks every connection. Nothing leaves the phone until the manager taps Send or Copy.</li>
+            <li><strong>Storage:</strong> the whole state saves to one versioned local storage key, and the app asks the browser to keep it.</li>
+            <li><strong>Browser APIs:</strong> local storage, persistent storage, the Web Share API with files, the clipboard, vibration and print.</li>
+            <li><strong>Runs on:</strong> Chrome on a mid-tier Android phone with no signal and no data, and on a PC browser.</li>
+            <li><strong>State:</strong> one object holding prices, portion settings, the current quote and the saved quotes. A quote record holds client, date, time, guests, event type, mains, sides, salads, add-ons, status, ticks, budget and slips.</li>
+          </ul>
+          <h3 class="guide-sub">Sync and logic</h3>
+          <ul class="spec-list">
+            <li><strong>Sync file:</strong> JSON with an app tag, version, timestamp, prices, portions and quotes, sent by WhatsApp or email from the phone, or saved on a PC. A quote with a newer update stamp replaces the older copy, and nothing is deleted.</li>
+            <li><strong>Menu and pricing:</strong> everything an event needs is itemized and priced, from mains to desserts and from tables to candelabras, and every price is editable. A base rate per guest, plus extra mains, upgrades and add-ons per guest.</li>
+            <li><strong>Crew:</strong> 1 kitchen hand per 60 guests, 1 waiter per 30, 1 strike-down hand per 80, plus the driver for event and pre-event days.</li>
+            <li><strong>Portions:</strong> adults plus children at 70%, with a 5% buffer.</li>
+          </ul>
+          <h3 class="guide-sub">Next and security</h3>
+          <ul class="spec-list">
+            <li><strong>Planned sync:</strong> live sync through a secure <strong>SQL database (Supabase)</strong> can be attached later, next to the WhatsApp and email file.</li>
+            <li><strong>Planned features:</strong> Google Drive for slips, and invoicing.</li>
+            <li><strong>Security:</strong> when the Flow connects to Google Drive or a <strong>SQL database (Supabase)</strong>, access runs through a sign-in with set permissions. Ethical data handling is built in, including the POPIA duties of a registered Information Officer.</li>
+            <li><strong>Built with:</strong> LLMs, on a phone, with no desktop.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="win panel" aria-labelledby="pdf-title">
+        <div class="win-bar" aria-hidden="true"><span class="dot dot-red"></span><span class="dot dot-yellow"></span><span class="dot dot-green"></span><span class="win-id">Download</span></div>
+        <div class="win-body">
+          <p class="win-tag">Swipe-through PDF</p>
+          <h2 id="pdf-title">Take the story with you</h2>
+          <p>The same story, screenshots and specs as a 12-page PDF you can read on a phone.</p>
+          <p><a class="text-link" href="../assets/docs/The-Flow-Offline-App.pdf" download>Download the Flow PDF (about 5 MB)</a></p>
+        </div>
+      </article>
+
+      <article class="win panel" aria-labelledby="related-title">
+        <div class="win-bar" aria-hidden="true"><span class="dot dot-red"></span><span class="dot dot-yellow"></span><span class="dot dot-green"></span><span class="win-id">Next</span></div>
+        <div class="win-body">
+          <p class="win-tag">Keep going</p>
+          <h2 id="related-title">Related reading</h2>
+          <ul class="guide-related"><li><a class="text-link" href="case-studies.html">Case studies</a></li><li><a class="text-link" href="consent-basics.html">Data collection and consent basics</a></li><li><a class="text-link" href="../insights.html">All insights and ideas</a></li></ul>
+        </div>
+      </article>
+    </div>
+
+    <p class="fine-print">Last updated 6 December 2026. The client is not named. Invoicing, Google Drive and live database sync are planned and are not part of the current build.</p>
+
+    <section class="cta-panel" aria-labelledby="ask-title">
+      <h2 id="ask-title">Questions about the build?</h2>
+      <p>Ask me how it was made, or talk to us about your own digital presence.</p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="/solutions.html#service-dpa">Book your free DPA <span aria-hidden="true">&rarr;</span></a>
+        <a class="btn btn-outline" href="https://wa.me/27695326613?text=Hi%20Max%2C%20I%20read%20about%20the%20Flow%20offline%20app%20and%20I%20have%20a%20question." target="_blank" rel="noopener">Ask on WhatsApp</a>
+      </div>
+    </section>
+  </main>
+
+<footer class="wmc-footer">
+  <div class="wmc-footer__grid">
+
+    <section class="wmc-footer__col" aria-labelledby="wmc-footer-brand">
+      <h2 id="wmc-footer-brand" class="wmc-footer__heading">WeMustCreate</h2>
+      <p class="wmc-footer__text">Set-and-forget digital presence for Johannesburg small businesses, families and elders. No monthly subscriptions.</p>
+      <ul class="wmc-footer__list">
+        <li><a href="https://wa.me/27695326613?text=Hi%20Max%2C%20I%20would%20like%20to%20talk%20about%20my%20digital%20presence.">Message us on WhatsApp</a></li>
+        <li><a href="tel:+27695326613">+27 69 532 6613</a></li>
+        <li><a href="mailto:hello@wemustcreate.co.za">hello@wemustcreate.co.za</a></li>
+      </ul>
+    </section>
+
+    <nav class="wmc-footer__col" aria-labelledby="wmc-footer-explore">
+      <h2 id="wmc-footer-explore" class="wmc-footer__heading">Explore</h2>
+      <ul class="wmc-footer__list">
+        <li><a href="/">Home</a></li>
+        <li><a href="/solutions.html">Solutions and pricing</a></li>
+        <li><a href="/collective.html">The Collective</a></li>
+        <li><a href="/connect.html">Free Digital Presence Assessment</a></li>
+        <li><a href="/insights.html">Insights and ideas</a></li>
+      </ul>
+    </nav>
+
+    <nav class="wmc-footer__col" aria-labelledby="wmc-footer-intel">
+      <h2 id="wmc-footer-intel" class="wmc-footer__heading">Intel Hub</h2>
+      <ul class="wmc-footer__list">
+        <li><a href="/intel.html">All guides</a></li>
+        <li><a href="/intel/case-studies.html">Case studies</a></li>
+        <li><a href="/intel/job-market-toolkit.html">Job market toolkit</a></li>
+        <li><a href="/intel/ncii.html">NCII support guide</a></li>
+      </ul>
+    </nav>
+
+    <nav class="wmc-footer__col" aria-labelledby="wmc-footer-legal">
+      <h2 id="wmc-footer-legal" class="wmc-footer__heading">Legal and privacy</h2>
+      <ul class="wmc-footer__list">
+        <li><a href="/privacy.html">Privacy Policy</a></li>
+        <li><a href="/terms.html">Terms of Use</a></li>
+      </ul>
+    </nav>
+
+  </div>
+
+  <div class="wmc-footer__strip">
+    <p class="wmc-footer__brand-line">WE MUST CREATE &mdash; WEMUSTCREATE</p>
+    <p class="wmc-footer__copy">&copy; 2026 WeMustCreate, Johannesburg. Sole proprietor.</p>
+  </div>
+</footer>
+<!-- site-menu:panel -->
+<div id="site-menu" class="sm-panel" popover>
+  <div class="sm-head">
+    <div class="sm-brand">
+      <img src="https://ik.imagekit.io/wemustcreate/Shield.png?updatedAt=1777882057056" alt="" width="32" height="32" loading="lazy">
+      <span class="sm-brand-text"><span class="sm-brand-name">SEARCH <span>PLAYBOOK</span></span><span class="sm-brand-sub">WeMustCreate</span></span>
+    </div>
+    <button type="button" class="sm-close" popovertarget="site-menu" popovertargetaction="hide" aria-label="Close menu" data-site-menu-close><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </div>
+  <div class="sm-body">
+    <nav aria-label="Site pages">
+      <p class="sm-label">Pages</p>
+      <ul class="sm-list"><li><a class="sm-link" href="../"><span>Home</span></a></li><li><a class="sm-link" href="../solutions.html"><span>Solutions and pricing</span></a></li><li><a class="sm-link" href="../connect.html"><span>Free Digital Presence Assessment</span></a></li><li><a class="sm-link" href="../insights.html"><span>Insights and ideas</span></a></li><li><a class="sm-link" href="../intel.html"><span>Intel Hub</span></a><ul class="sm-sub"><li><a class="sm-link" href="../intel/ncii.html"><span>NCII protection guide</span></a></li><li><a class="sm-link" href="../intel/case-studies.html"><span>Case studies</span></a></li><li><a class="sm-link" href="../intel/job-market-toolkit.html"><span>Job market toolkit</span></a></li></ul></li><li><a class="sm-link" href="../collective.html"><span>Collective</span></a></li></ul>
+      <ul class="sm-list sm-list--legal"><li><a class="sm-link" href="../privacy.html"><span>Privacy policy</span></a></li><li><a class="sm-link" href="../terms.html"><span>Terms of service</span></a></li></ul>
+    </nav>
+  </div>
+  <div class="sm-foot">
+    <a class="sm-cta" href="../solutions.html#service-dpa">Book your free DPA (R750 value) →</a>
+    <a class="sm-wa" href="https://wa.me/27695326613" target="_blank" rel="noopener">WhatsApp +27 69 532 6613</a>
+  </div>
+</div>
+<!-- /site-menu:panel -->
+</body>
+</html>
